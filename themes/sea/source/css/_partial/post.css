@@ -18,6 +18,7 @@
 }
 
 .sea-post-time,
+.sea-post-reading-time,
 .sea-post-tags,
 .sea-post-categories {
   display: inline-flex;

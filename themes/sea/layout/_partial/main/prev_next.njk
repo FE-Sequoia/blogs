@@ -2,6 +2,7 @@
   <div class="sea-prev-next-wrapper">
     {% if page.prev %}
       <div class="prev">
+        <span class="sea-prev-next-label">上一篇</span>
         {{ partial('svg/arrow_left') }}
         <a class="link" href="{{ url_for(page.prev.path) }}">
           {{ page.prev.title }}
@@ -13,6 +14,7 @@
         <a class="link" href="{{ url_for(page.next.path) }}">
           {{ page.next.title }}
         </a>
+        <span class="sea-prev-next-label">下一篇</span>
         {{ partial('svg/arrow_right') }}
       </div>
     {% endif %}

@@ -100,3 +100,17 @@ hexo.extend.helper.register('generateJSONLD', function (page) {
 
   return `<script type="application/ld+json">\n${JSON.stringify(jsonld)}\n</script>`;
 });
+
+hexo.extend.helper.register('readingTime', function (content) {
+  const text = String(content || '')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const cjkCharacters = (text.match(/[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/g) || []).length;
+  const latinWords = (text.match(/[A-Za-z0-9]+(?:['-][A-Za-z0-9]+)*/g) || []).length;
+  const minutes = Math.max(1, Math.ceil((cjkCharacters + latinWords) / 400));
+
+  return minutes;
+});

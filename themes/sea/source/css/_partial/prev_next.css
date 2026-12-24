@@ -44,3 +44,8 @@
   width: .875rem;
   height: .875rem;
 }
+.sea-prev-next-label {
+  flex-shrink: 0;
+  color: var(--sea-color-text-3);
+  font-size: .75rem;
+}
