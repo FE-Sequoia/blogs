@@ -1,0 +1,35 @@
+#sea-particle-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.58;
+}
+
+.sea-header,
+#sea-main-wrapper,
+#sea-footer-container {
+  position: relative;
+  z-index: 1;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.08), transparent 28%),
+    radial-gradient(circle at 88% 72%, rgba(16, 185, 129, 0.07), transparent 32%);
+  background-attachment: fixed;
+}
+
+html[theme='dark'] body {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(147, 197, 253, 0.10), transparent 28%),
+    radial-gradient(circle at 88% 72%, rgba(16, 185, 129, 0.08), transparent 32%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #sea-particle-background {
+    opacity: 0.35;
+  }
+}
