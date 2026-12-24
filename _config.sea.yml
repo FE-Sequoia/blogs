@@ -5,6 +5,8 @@
 
 # 1. 导航菜单
 menu:
+  - name: 书架
+    url: /reading/
   - name: 文章
     url: /posts/
   - name: 分类
@@ -13,6 +15,8 @@ menu:
     url: /tags/
   - name: 归档
     url: /archives/
+  - name: 关于
+    url: /about/
 
 # 2. 首页配置
 home:
@@ -28,15 +32,7 @@ appearance:
   accent_color: "#2196f3" # 实验室主题色：海洋蓝
 
 # 4. 社交链接
-socialLink:
-  - name: Github # 名称
-    link: https://github.com/fe-sequoia # 跳转链接
-  - name: Twitter # 名称
-    link: https://github.com/fe-sequoia # 跳转链接
-  - name: Facebook # 名称
-    link: https://github.com/fe-sequoia # 跳转链接
-  - name: Instagram # 名称
-    link: https://github.com/fe-sequoia # 跳转链接
+socialLink: []
 
 # 5. 评论设置 (如果你以后要用)
 # valine:

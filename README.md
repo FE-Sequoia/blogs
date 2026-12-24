@@ -86,6 +86,7 @@ git push origin main
 
 - `source/_posts/`：文章源码，按主题分目录存放
 - `source/about/`：关于页
+- `source/reading/`：书架与读书清单
 - `source/archives/`：归档页
 - `source/categories/`：分类页
 - `source/tags/`：标签页
