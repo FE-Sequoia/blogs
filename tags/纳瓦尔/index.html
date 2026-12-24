@@ -45,6 +45,7 @@
 
 </head>
 <body>
+  <canvas id="sea-particle-background" aria-hidden="true"></canvas>
   <header class="sea-header">
     <nav class="sea-nav-wrap">
   <div class="sea-nav-logo" title="一间慢慢收拾的电子书房">
@@ -57,6 +58,14 @@
 
     <div id="sea-nav-dimmer"></div>
 <div class="sea-menu-wrap">
+  
+    <a
+      class="sea-menu-link "
+      
+      href="/blogs/reading/"
+    >
+      书架
+    </a>
   
     <a
       class="sea-menu-link "
@@ -88,6 +97,14 @@
       href="/blogs/archives/"
     >
       归档
+    </a>
+  
+    <a
+      class="sea-menu-link "
+      
+      href="/blogs/about/"
+    >
+      关于
     </a>
   
 
@@ -171,50 +188,6 @@
   <div class="sea-footer-row">
     <div class="sea-footer-menu-link">
       
-        <a
-          class="sea-footer-link"
-          
-            target="_blank"
-          
-          href="https://github.com/fe-sequoia"
-        >
-          Github
-        </a>
-        <span class="sea-footer-link__dot">·</span>
-      
-        <a
-          class="sea-footer-link"
-          
-            target="_blank"
-          
-          href="https://github.com/fe-sequoia"
-        >
-          Twitter
-        </a>
-        <span class="sea-footer-link__dot">·</span>
-      
-        <a
-          class="sea-footer-link"
-          
-            target="_blank"
-          
-          href="https://github.com/fe-sequoia"
-        >
-          Facebook
-        </a>
-        <span class="sea-footer-link__dot">·</span>
-      
-        <a
-          class="sea-footer-link"
-          
-            target="_blank"
-          
-          href="https://github.com/fe-sequoia"
-        >
-          Instagram
-        </a>
-        <span class="sea-footer-link__dot">·</span>
-      
     </div>
   </div>
   
@@ -230,7 +203,7 @@
     </div>
     <span class="split-line">|</span>
     <div class="sea-footer-theme-by">
-      在静默中耕耘，于无声处积淀
+      慢慢读，慢慢写，慢慢整理
       <!--Theme by <a class="theme" href="https://github.com/hai-zou/hexo-theme-sea" target="_blank">Sea</a>-->
     </div>
   </div>
@@ -244,6 +217,10 @@
 
 
 <script src="/blogs/js/back-to-top.js" defer></script>
+
+
+<script src="/blogs/js/particle.js" defer></script>
+
 
 </body>
 </html>
