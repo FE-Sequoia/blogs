@@ -19,10 +19,10 @@
   const createParticle = (initial = false) => ({
     x: random(0, width),
     y: initial ? random(0, height) : random(-20, -height * 0.1),
-    radius: random(0.6, 2.4),
+    radius: random(1.1, 4.6),
     speed: random(0.12, 0.55),
     drift: random(-0.16, 0.16),
-    alpha: random(0.18, 0.62),
+    alpha: random(0.28, 0.78),
     phase: random(0, Math.PI * 2),
     phaseSpeed: random(0.008, 0.025)
   });
@@ -37,7 +37,7 @@
     canvas.style.height = `${height}px`;
     context.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const count = Math.max(28, Math.min(90, Math.floor((width * height) / 16000)));
+    const count = Math.max(60, Math.min(180, Math.floor((width * height) / 9000)));
     particles = Array.from({ length: count }, () => createParticle(true));
 
     window.cancelAnimationFrame(animationFrame);
@@ -71,16 +71,16 @@
       }
 
       const alpha = particle.alpha * (0.78 + Math.sin(particle.phase) * 0.22);
-      context.globalAlpha = Math.max(0.08, alpha);
+      context.globalAlpha = Math.max(0.16, alpha);
       context.fillStyle = `rgba(${rgb}, 1)`;
       context.beginPath();
       context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
       context.fill();
 
-      if (!reduceMotionQuery.matches && particle.radius > 1.7) {
+      if (!reduceMotionQuery.matches && particle.radius > 2.2) {
         context.globalAlpha = Math.max(0.04, alpha * 0.28);
         context.strokeStyle = `rgba(${rgb}, 1)`;
-        context.lineWidth = 0.6;
+        context.lineWidth = 0.8;
         context.beginPath();
         context.moveTo(particle.x, particle.y);
         context.lineTo(particle.x - particle.drift * 16, particle.y - particle.speed * 16);
