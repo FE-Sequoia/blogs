@@ -5,7 +5,7 @@
   height: 100%;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.58;
+  opacity: 0.78;
 }
 
 .sea-header,
@@ -30,6 +30,6 @@ html[theme='dark'] body {
 
 @media (prefers-reduced-motion: reduce) {
   #sea-particle-background {
-    opacity: 0.35;
+    opacity: 0.5;
   }
 }
