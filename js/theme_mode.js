@@ -5,8 +5,7 @@ const THEME_MODE_DARK = 'dark';
 
 const getThemeKey = () => {
   const localTheme = window.localStorage.getItem(THEME_NAME);
-  const darkThemeMq = window.matchMedia("(prefers-color-scheme: dark)");
-  const defaultKey = darkThemeMq.matches ? THEME_MODE_DARK : THEME_MODE_LIGHT;
+  const defaultKey = THEME_MODE_DARK;
   return localTheme || defaultKey;
 }
 
