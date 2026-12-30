@@ -29,6 +29,14 @@
   </div>
 
   {% if is_post() %}
+    {% if not hasCategory(page, '片语') %}
+      {{ partial('_partial/post/post_footer', {
+        post_date: page.date,
+        citation: page.citation,
+        citation_url: page.citation_url,
+        show: false
+      }) }}
+    {% endif %}
     {{ partial('_partial/main/prev_next') }}
   {% endif %}
 </article>

@@ -1,0 +1,19 @@
+{% if show or citation %}
+  <footer class="sea-post-footer">
+    <div class="sea-post-footer-item">
+      <span class="sea-post-footer-label">创建日期</span>
+      <time>{{ date(post_date, 'YYYY-MM-DD') }}</time>
+    </div>
+
+    {% if citation %}
+      <div class="sea-post-footer-item">
+        <span class="sea-post-footer-label">引用来源</span>
+        {% if citation_url %}
+          <a href="{{ citation_url }}" target="_blank" rel="noopener">{{ citation }}</a>
+        {% else %}
+          <span>{{ citation }}</span>
+        {% endif %}
+      </div>
+    {% endif %}
+  </footer>
+{% endif %}

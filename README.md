@@ -15,6 +15,7 @@
 - **随笔**：想法、计划与生活观察
 - **读书笔记**：读过的书与留下的摘录、思考
 - **健康记录**：身体管理与健康实践
+- **片语**：按年度收集的短句、感想与格言
 
 ---
 
@@ -52,6 +53,23 @@ npx hexo new -p "read/2026/文章标题"
 
 文章会生成在 `source/` 下的对应目录中。
 
+片语按年度维护，每年一个文件，例如：
+
+```text
+source/_posts/phrases/2026/片语 2026.md
+```
+
+片语文章使用 `片语` 分类。正文按内容块展示，每个内容块右下角显示来源和时间；没有来源时只显示时间。来源格式示例：`--阿德勒·《理解人性》`。
+
+普通文章如有引用来源，可在 front matter 中补充：
+
+```yaml
+citation: 《书名》或文章来源
+citation_url: https://example.com/source
+```
+
+`citation_url` 可选，省略时只显示来源文字。
+
 ### 3. 本地预览
 
 ```bash
@@ -87,6 +105,7 @@ git push origin main
 - `source/_posts/`：文章源码，按主题分目录存放
 - `source/about/`：关于页
 - `source/reading/`：书架与读书清单
+- `source/_posts/phrases/`：按年度整理的片语
 - `source/archives/`：归档页
 - `source/categories/`：分类页
 - `source/tags/`：标签页

@@ -37,6 +37,109 @@
   justify-content: center;
 }
 
+.sea-post-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .75rem 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sea-color-divider);
+  color: var(--sea-color-text-2);
+  font-size: .9rem;
+}
+
+.sea-post-footer-item {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+
+.sea-post-footer-label {
+  color: var(--sea-color-text-3);
+}
+
+.sea-post-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.sea-post-footer a:hover {
+  color: var(--sea-color-primary);
+}
+
+.phrase-collection {
+  display: grid;
+  gap: .8rem;
+  margin-top: 1.25rem;
+  counter-reset: phrase;
+}
+
+.phrase-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: .9rem 1rem .75rem 3rem;
+  background: var(--sea-color-bg-soft);
+  border: 1px solid var(--sea-color-divider);
+  border-left: 2px solid var(--sea-color-primary);
+  border-radius: .55rem;
+  transition: border-color .3s ease;
+}
+
+.phrase-card::before {
+  counter-increment: phrase;
+  content: counter(phrase, decimal-leading-zero);
+  position: absolute;
+  top: .95rem;
+  left: 1rem;
+  color: var(--sea-color-primary);
+  font-size: .76rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1;
+  user-select: none;
+}
+
+.phrase-card:hover {
+  border-color: var(--sea-color-primary);
+}
+
+.phrase-card__content {
+  color: var(--sea-color-text-1);
+  font-size: .98rem;
+  line-height: 1.7;
+}
+
+.phrase-card__content p {
+  margin: 0;
+}
+
+.phrase-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .5rem 1rem;
+  margin-top: auto;
+  padding-top: .65rem;
+  color: var(--sea-color-text-3);
+  font-size: .78rem;
+  text-align: right;
+}
+
+.phrase-card__source {
+  color: var(--sea-color-text-2);
+}
+
+.phrase-card__time {
+  white-space: nowrap;
+}
+
 .sea-article-catalog-title {
   display: flex;
   align-items: center;

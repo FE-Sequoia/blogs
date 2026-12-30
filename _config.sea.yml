@@ -9,6 +9,8 @@ menu:
     url: /reading/
   - name: 文章
     url: /posts/
+  - name: 片语
+    url: /categories/片语/
   - name: 分类
     url: /categories/
   - name: 标签
