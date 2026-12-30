@@ -5,8 +5,6 @@
 
 # 1. 导航菜单
 menu:
-  - name: 书架
-    url: /reading/
   - name: 文章
     url: /posts/
   - name: 片语

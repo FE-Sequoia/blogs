@@ -14,7 +14,10 @@ timezone: Asia/Shanghai # 建议设置具体时区避免时间显示偏差
 # =========================================================
 url: https://fe-sequoia.github.io/blogs
 root: /blogs/
-permalink: posts/:abbrlink.html # 建议保持开启，有利于 SEO 和链接美化
+permalink: posts/:abbrlink.html # 保留 HTML 文件，输出无 .html 后缀链接
+pretty_urls:
+  trailing_index: true
+  trailing_html: false
 abbrlink:
     alg: crc32
     rep: hex
